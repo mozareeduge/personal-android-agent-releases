@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "apkUrl": "https://github.com/mozareeduge/personal-android-agent-releases/releases/download/v0.1.0/personal-android-agent-0.1.0.apk",
+  "sha256": "e792088794a5782ebf570fb60a6eae32a7ed3dee7cd39ae2b76012020fc11c52",
+  "sizeBytes": 18405162,
+  "releaseNotes": "First operational build. Finds files, previews and approves changes, undoes them, tells the truth when interrupted, and checks for a new version from inside the app.",
+  "publishedAt": "2026-11-27T08:27:44Z"
+}
