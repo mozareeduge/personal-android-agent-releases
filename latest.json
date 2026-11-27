@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2.0",
-  "apkUrl": "https://github.com/mozareeduge/personal-android-agent-releases/releases/download/v0.2.0/personal-android-agent-0.2.0.apk",
-  "sha256": "c025809dd6b3547c9f4d1241f04a60422c2cad2174837b986e038943a97dae3d",
-  "sizeBytes": 18405158,
-  "releaseNotes": "Second publish, produced entirely by tools/publish.sh. Proof that the update path works end to end: install 0.1.0, then this app finds this version by itself, checks the checksum and the signature, and hands the file to Android's installer without losing your tasks or settings.",
-  "publishedAt": "2026-11-27T08:38:49Z"
+  "versionCode": 3,
+  "versionName": "0.2.1",
+  "apkUrl": "https://github.com/mozareeduge/personal-android-agent-releases/releases/download/v0.2.1/personal-android-agent-0.2.1.apk",
+  "sha256": "4bfb992dcd1ca8c384bf69df2ceea4fe175ce2bc214103d0dcfe1a527466e148",
+  "sizeBytes": 18405162,
+  "releaseNotes": "Final build for this pass. The About screen and the update check now read the real version from the package, and the release channel is proven live: install 0.1.0 or 0.2.0, and this app offers this version by itself.",
+  "publishedAt": "2026-11-27T08:56:04Z"
 }
